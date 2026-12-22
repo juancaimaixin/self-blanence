@@ -4,6 +4,10 @@ I built this robot around an ESP32-S3 and an MPU6050. When the robot starts to t
 
 I added Bluetooth so I could tune the PID gains from my phone without uploading the code after every change.
 
+<p align="center">
+  <img src="images/self-balancing-robot.jpg" width="320" alt="Two-wheeled robot prototype with the ESP32-S3, batteries and wiring mounted between the wheels">
+</p>
+
 ## Features
 
 - PID balance control with an adjustable target angle
